@@ -1,0 +1,5 @@
+experiment,trees,max_depth,max_samples,training_rows,features,submission_rows,missing_predictions,submission_file
+RF1,50,15,300000,2735568,101,28512,0,submission_RF1_trees50_depth15_samples300k.csv
+RF3,100,20,300000,2735568,101,28512,0,submission_RF3_trees100_depth20_samples300k.csv
+RF5,200,20,500000,2735568,101,28512,0,submission_RF5_trees200_depth20_samples500k.csv
+LightGBM,1500,-1,all,2735568,101,28512,0,submission_LightGBM_trees1500_leaves31_lr005.csv
